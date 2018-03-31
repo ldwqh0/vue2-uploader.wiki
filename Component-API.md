@@ -21,14 +21,13 @@
 |on-item-cancel|文件取消上传事件|(fileItem: FileItem)|取消的文件项|
 |on-item-error|文件上传错误事件|(fileItem: FileItem,error:Error)|错误的文件项,错误信息|
 |on-item-complete|文件上传完成（无论成功还是失败都会引发该事件）|(fileItem: FileItem)|完成的文件项|
-## FileItem
-### FileItem属性
+## FileItem属性
 |属性名称|类型|属性说明|
 | :- | :- | :-|
 |progress|Number|文件上传进度,0-100之间的数值|
 |file|File|文件信息|
 |id|String|一个只读属性,文件上传前的唯一识别符,在后来的版本中可能修改为文件hash值,可用于循环中的v-for :key标记|
-### fileItem的可用方法
+## FileItem方法
 |方法名称|说明|
 |:-|:-|
 |fileItem.upload()|将文件项加入上传队列,加入队列的文件可能不会立即上传|
