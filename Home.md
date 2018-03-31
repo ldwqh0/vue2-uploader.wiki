@@ -1,1 +1,1 @@
-Welcome to the vue2-uploader wiki!
+[分块上传](https://github.com/ldwqh0/vue2-uploader/wiki/Component-API)
