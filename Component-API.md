@@ -21,6 +21,11 @@
 |on-item-cancel|文件取消上传事件|(fileItem: FileItem)|取消的文件项|
 |on-item-error|文件上传错误事件|(fileItem: FileItem,error:Error)|错误的文件项,错误信息|
 |on-item-complete|文件上传完成（无论成功还是失败都会引发该事件）|(fileItem: FileItem)|完成的文件项|
+## 实例方法
+|方法名称|说明|
+|:-|:-|
+|uploadAll()|将所有文件添加到上传队列|
+
 ## FileItem属性
 |属性名称|类型|属性说明|
 | :- | :- | :-|
@@ -31,4 +36,4 @@
 |方法名称|说明|
 |:-|:-|
 |fileItem.upload()|将文件项加入上传队列,加入队列的文件可能不会立即上传|
-|fileItem.cancel()|取消上传,取消在队列中的项（包括未开始上传和上传中的文件）,并将文件从files中移除.已经上传的文件不可取消.取消上传中的文件会导致上传项抛出异常,并引发on-item-error事件|
+|fileItem.cancel()|取消上传,取消在队列中的项（包括未开始上传和上传中的文件）,并将文件从files中移除.已经上传的文件不可取消.在非分块模式下取消上传中的文件会导致上传项抛出异常,并引发on-item-error事件|
