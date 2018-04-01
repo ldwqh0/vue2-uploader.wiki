@@ -29,9 +29,10 @@
 ## FileItem属性
 |属性名称|类型|属性说明|
 | :- | :- | :-|
-|progress|Number|文件上传进度,0-100之间的数值|
-|file|File|文件信息|
 |id|String|一个只读属性,文件上传前的唯一识别符,在后来的版本中可能修改为文件hash值,可用于循环中的v-for :key标记|
+|file|File|文件信息|
+|progress|Number|文件上传进度,0-100之间的数值|
+|state|String|文件的状态,分别是new,runnable,running,blocked(保留),dead|
 ## FileItem方法
 |方法名称|说明|
 |:-|:-|
