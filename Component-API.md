@@ -13,14 +13,15 @@
 ## 组件事件
 |事件名称|说明|回调参数|参数说明|
 | :- | :- | :- | :- |
-|on-add|添加文件事件|(fileItem: FileItem)|被添加的文件项|
+|add|添加文件事件|(fileItem: FileItem)|被添加的文件项|
 |change|文件改变事件|(files[]: Files[])|所有的文件项|
-|on-complete|所有文件上传完成|无|无|
-|on-item-progress|文件上传进度改变事件|(fileItem: FileItem,p)|fileItem: 产生进度改变的文件,p: 进度信息|
-|on-item-success|文件上传成功事件|(fileItem: FileItem,response: Response)|上传成功的文件项,服务器响应|
-|on-item-cancel|文件取消上传事件|(fileItem: FileItem)|取消的文件项|
-|on-item-error|文件上传错误事件|(fileItem: FileItem,error:Error)|错误的文件项,错误信息|
-|on-item-complete|文件上传完成（无论成功还是失败都会引发该事件）|(fileItem: FileItem)|完成的文件项|
+|complete|所有文件上传完成|无|无|
+|progress|整体进度改变时发生|progress: Number|当前总进度|
+|item-progress|文件上传进度改变事件|(fileItem: FileItem,p)|fileItem: 产生进度改变的文件,p: 进度信息|
+|item-success|文件上传成功事件|(fileItem: FileItem,response: Response)|上传成功的文件项,服务器响应|
+|item-cancel|文件取消上传事件|(fileItem: FileItem)|取消的文件项|
+|item-error|文件上传错误事件|(fileItem: FileItem,error:Error)|错误的文件项,错误信息|
+|item-complete|文件上传完成（无论成功还是失败都会引发该事件）|(fileItem: FileItem)|完成的文件项|
 ## 实例方法
 |方法名称|说明|
 |:-|:-|
