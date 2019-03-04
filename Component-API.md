@@ -32,7 +32,7 @@
 | :- | :- | :-|
 |id|String|一个只读属性,文件上传前的唯一识别符,在后来的版本中可能修改为文件hash值,可用于循环中的v-for :key标记|
 |file|File|文件信息|
-|progress|Number|文件上传进度,0-100之间的数值|
+|progress|Number|文件上传进度,0-100之间的数值|`
 |state|String|文件的状态,分别是new,runnable,running,blocked(保留),dead.我们不应该在自己的代码中修改该状态|
 ## FileItem方法
 |方法名称|说明|
